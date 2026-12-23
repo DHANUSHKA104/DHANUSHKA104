@@ -1,0 +1,41 @@
+name: Update IST Observatory Greeting
+
+on:
+  schedule:
+    # 05:00 IST (Dawn -> Good morning)
+    - cron: "30 23 * * *"
+    # 12:00 IST (Solar Transit -> Good afternoon)
+    - cron: "30 6 * * *"
+    # 17:00 IST (Night Watch -> Good evening)
+    - cron: "30 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-greeting:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Regenerate IST greeting SVG
+        run: python .github/scripts/generate_greeting.py
+
+      - name: Commit updated SVG if changed
+        run: |
+          if git diff --quiet assets/greeting.svg; then
+            echo "No greeting transition required."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/greeting.svg
+          git commit -m "chore: update observatory IST greeting"
+          git push
