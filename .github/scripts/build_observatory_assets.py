@@ -176,28 +176,28 @@ def brass_frame_rects(w: int, h: int, bg_id: str, glow_id: str) -> str:
 def build_hero(fp: FontPack) -> None:
     reg = GlyphRegistry(fp)
     w, h = 900, 296
-    title = reg.render_text("serif", "DHANUSHKA K. S.", w / 2, 134, 52, "#fef3c7", align="center", tracking=2.4)
+    title = reg.render_text("serif", "DHANUSHKA K. S.", w / 2, 130, 52, "#fef3c7", align="center", tracking=2.4)
     role = reg.render_text(
         "sans_bold",
         "ECE UNDERGRADUATE  ·  AI AGENTS, FULL-STACK & EMBEDDED SYSTEMS",
         w / 2,
-        177,
-        18.2,
+        173,
+        16.6,
         "#2dd4bf",
         align="center",
-        tracking=0.9,
+        tracking=0.6,
     )
     pill_txt = reg.render_text(
         "mono",
         "V.S.B. Engineering College · Karur, Tamil Nadu · B.E. ECE (2024–2028)",
         w / 2,
-        224,
-        15.2,
+        220,
+        13.8,
         "#fef3c7",
         align="center",
         opacity=0.94,
     )
-    pill_w = fp.text_width("mono", "V.S.B. Engineering College · Karur, Tamil Nadu · B.E. ECE (2024–2028)", 15.2) + 44
+    pill_w = fp.text_width("mono", "V.S.B. Engineering College · Karur, Tamil Nadu · B.E. ECE (2024–2028)", 13.8) + 38
     pill_x = w / 2 - pill_w / 2
 
     aria_hero = html.escape("Dhanushka K S — ECE Undergraduate building AI Agents, Full-Stack & Embedded Systems", quote=True)
@@ -275,19 +275,19 @@ def build_hero(fp: FontPack) -> None:
   </g>
 
   <!-- Left Observatory Dome Silhouette & Warm Lantern -->
-  <g transform="translate(22,164)">
+  <g transform="translate(18,178) scale(0.84)">
     <path d="M22 106 L22 58 C22 24, 98 24, 98 58 L98 106 Z" fill="#09101f" stroke="#b08d57" stroke-opacity="0.55" stroke-width="1.3" />
     <path d="M20 58 Q60 49 100 58" fill="none" stroke="#b08d57" stroke-opacity="0.5" stroke-width="1.1" />
     <!-- Telescope barrel pointing at stars -->
-    <line x1="78" y1="34" x2="118" y2="6" stroke="#b08d57" stroke-width="4.5" stroke-linecap="round" />
-    <line x1="78" y1="34" x2="118" y2="6" stroke="#fef3c7" stroke-opacity="0.5" stroke-width="1.2" stroke-linecap="round" />
+    <line x1="78" y1="34" x2="112" y2="10" stroke="#b08d57" stroke-width="4.5" stroke-linecap="round" />
+    <line x1="78" y1="34" x2="112" y2="10" stroke="#fef3c7" stroke-opacity="0.5" stroke-width="1.2" stroke-linecap="round" />
     <!-- Warm arched window -->
     <circle cx="60" cy="84" r="22" fill="url(#domeGlow)" />
     <path d="M53 106 L53 84 A7 7 0 0 1 67 84 L67 106 Z" fill="#fef3c7" fill-opacity="0.78" />
   </g>
 
   <!-- Right ECE Workbench / Dish Antenna & Oscilloscope Monitor Silhouette -->
-  <g transform="translate(752,168)">
+  <g transform="translate(780,180) scale(0.84)">
     <rect x="34" y="42" width="76" height="44" rx="5" fill="#09101f" stroke="#b08d57" stroke-opacity="0.55" stroke-width="1.3" />
     <polyline points="42,64 52,64 57,50 63,78 69,56 75,70 81,64 102,64" fill="none" stroke="#2dd4bf" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
     <!-- Dish antenna -->
@@ -314,7 +314,7 @@ def build_hero(fp: FontPack) -> None:
   <g>{role}</g>
 
   <!-- Location / degree pill -->
-  <rect x="{pill_x:.1f}" y="201" width="{pill_w:.1f}" height="34" rx="17" fill="#0b1529" fill-opacity="0.9" stroke="#b08d57" stroke-opacity="0.72" stroke-width="1.1" />
+  <rect x="{pill_x:.1f}" y="197" width="{pill_w:.1f}" height="34" rx="17" fill="#0b1529" fill-opacity="0.9" stroke="#b08d57" stroke-opacity="0.72" stroke-width="1.1" />
   <g>{pill_txt}</g>
 </svg>
 '''
