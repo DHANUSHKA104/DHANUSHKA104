@@ -175,29 +175,29 @@ def brass_frame_rects(w: int, h: int, bg_id: str, glow_id: str) -> str:
 
 def build_hero(fp: FontPack) -> None:
     reg = GlyphRegistry(fp)
-    w, h = 960, 290
-    title = reg.render_text("serif", "DHANUSHKA K. S.", w / 2, 134, 52, "#fef3c7", align="center", tracking=2.6)
+    w, h = 900, 296
+    title = reg.render_text("serif", "DHANUSHKA K. S.", w / 2, 134, 52, "#fef3c7", align="center", tracking=2.4)
     role = reg.render_text(
         "sans_bold",
         "ECE UNDERGRADUATE  ·  AI AGENTS, FULL-STACK & EMBEDDED SYSTEMS",
         w / 2,
-        175,
-        16.5,
+        177,
+        18.2,
         "#2dd4bf",
         align="center",
-        tracking=1.1,
+        tracking=0.9,
     )
     pill_txt = reg.render_text(
         "mono",
         "V.S.B. Engineering College · Karur, Tamil Nadu · B.E. ECE (2024–2028)",
         w / 2,
-        219,
-        13.2,
+        224,
+        15.2,
         "#fef3c7",
         align="center",
-        opacity=0.92,
+        opacity=0.94,
     )
-    pill_w = fp.text_width("mono", "V.S.B. Engineering College · Karur, Tamil Nadu · B.E. ECE (2024–2028)", 13.2) + 46
+    pill_w = fp.text_width("mono", "V.S.B. Engineering College · Karur, Tamil Nadu · B.E. ECE (2024–2028)", 15.2) + 44
     pill_x = w / 2 - pill_w / 2
 
     aria_hero = html.escape("Dhanushka K S — ECE Undergraduate building AI Agents, Full-Stack & Embedded Systems", quote=True)
@@ -258,24 +258,24 @@ def build_hero(fp: FontPack) -> None:
 
   <!-- Constellations (left & right sky) -->
   <g stroke="#8b7bd8" stroke-opacity="0.48" stroke-width="1" fill="none">
-    <polyline points="205,64 242,46 286,58 312,34 352,48" />
-    <polyline points="628,44 668,62 710,41 748,66 785,48" />
-    <circle cx="480" cy="128" r="142" stroke="#b08d57" stroke-opacity="0.16" stroke-dasharray="3 6" />
-    <circle cx="480" cy="128" r="196" stroke="#2dd4bf" stroke-opacity="0.10" stroke-dasharray="2 8" />
+    <polyline points="175,64 212,46 256,58 282,34 322,48" />
+    <polyline points="598,44 638,62 680,41 718,66 755,48" />
+    <circle cx="450" cy="130" r="142" stroke="#b08d57" stroke-opacity="0.16" stroke-dasharray="3 6" />
+    <circle cx="450" cy="130" r="196" stroke="#2dd4bf" stroke-opacity="0.10" stroke-dasharray="2 8" />
   </g>
   <g fill="#fef3c7">
-    <circle cx="205" cy="64" r="2.2" class="tw1"/><circle cx="242" cy="46" r="1.8"/><circle cx="286" cy="58" r="2.4" class="tw2"/>
-    <circle cx="312" cy="34" r="1.7"/><circle cx="352" cy="48" r="2.1" class="tw1"/>
-    <circle cx="628" cy="44" r="2.0" class="tw2"/><circle cx="668" cy="62" r="2.3"/><circle cx="710" cy="41" r="1.9" class="tw1"/>
-    <circle cx="748" cy="66" r="2.2" class="tw2"/><circle cx="785" cy="48" r="1.8"/>
-    <circle cx="112" cy="42" r="1.4" opacity="0.7"/><circle cx="156" cy="96" r="1.2" opacity="0.55" class="tw2"/>
-    <circle cx="412" cy="28" r="1.5" opacity="0.75" class="tw1"/><circle cx="548" cy="24" r="1.6" opacity="0.7" class="tw2"/>
-    <circle cx="848" cy="86" r="1.4" opacity="0.65"/><circle cx="912" cy="46" r="1.7" opacity="0.75" class="tw1"/>
-    <circle cx="62" cy="118" r="1.2" opacity="0.5"/><circle cx="892" cy="132" r="1.3" opacity="0.55"/>
+    <circle cx="175" cy="64" r="2.2" class="tw1"/><circle cx="212" cy="46" r="1.8"/><circle cx="256" cy="58" r="2.4" class="tw2"/>
+    <circle cx="282" cy="34" r="1.7"/><circle cx="322" cy="48" r="2.1" class="tw1"/>
+    <circle cx="598" cy="44" r="2.0" class="tw2"/><circle cx="638" cy="62" r="2.3"/><circle cx="680" cy="41" r="1.9" class="tw1"/>
+    <circle cx="718" cy="66" r="2.2" class="tw2"/><circle cx="755" cy="48" r="1.8"/>
+    <circle cx="92" cy="42" r="1.4" opacity="0.7"/><circle cx="136" cy="96" r="1.2" opacity="0.55" class="tw2"/>
+    <circle cx="382" cy="28" r="1.5" opacity="0.75" class="tw1"/><circle cx="518" cy="24" r="1.6" opacity="0.7" class="tw2"/>
+    <circle cx="808" cy="86" r="1.4" opacity="0.65"/><circle cx="858" cy="46" r="1.7" opacity="0.75" class="tw1"/>
+    <circle cx="52" cy="118" r="1.2" opacity="0.5"/><circle cx="838" cy="132" r="1.3" opacity="0.55"/>
   </g>
 
   <!-- Left Observatory Dome Silhouette & Warm Lantern -->
-  <g transform="translate(26,158)">
+  <g transform="translate(22,164)">
     <path d="M22 106 L22 58 C22 24, 98 24, 98 58 L98 106 Z" fill="#09101f" stroke="#b08d57" stroke-opacity="0.55" stroke-width="1.3" />
     <path d="M20 58 Q60 49 100 58" fill="none" stroke="#b08d57" stroke-opacity="0.5" stroke-width="1.1" />
     <!-- Telescope barrel pointing at stars -->
@@ -287,7 +287,7 @@ def build_hero(fp: FontPack) -> None:
   </g>
 
   <!-- Right ECE Workbench / Dish Antenna & Oscilloscope Monitor Silhouette -->
-  <g transform="translate(806,162)">
+  <g transform="translate(752,168)">
     <rect x="34" y="42" width="76" height="44" rx="5" fill="#09101f" stroke="#b08d57" stroke-opacity="0.55" stroke-width="1.3" />
     <polyline points="42,64 52,64 57,50 63,78 69,56 75,70 81,64 102,64" fill="none" stroke="#2dd4bf" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
     <!-- Dish antenna -->
@@ -298,8 +298,8 @@ def build_hero(fp: FontPack) -> None:
   </g>
 
   <!-- Distant mountain silhouette & ECE Signal Waveform Horizon -->
-  <path d="M0 264 Q130 236 260 258 T520 252 T760 260 T960 246 L960 290 L0 290 Z" fill="#080d1a" fill-opacity="0.92" />
-  <path d="M16 266 C120 266, 175 248, 235 266 C295 284, 345 244, 415 266 C485 286, 540 244, 605 266 C670 286, 735 250, 800 266 C855 280, 905 258, 944 266" fill="none" stroke="#2dd4bf" stroke-opacity="0.48" stroke-width="1.6" class="wave" />
+  <path d="M0 270 Q130 242 260 264 T520 258 T740 266 T900 252 L900 296 L0 296 Z" fill="#080d1a" fill-opacity="0.92" />
+  <path d="M16 272 C120 272, 175 254, 235 272 C295 290, 345 250, 415 272 C485 292, 540 250, 605 272 C670 292, 725 256, 780 272 C825 284, 860 264, 884 272" fill="none" stroke="#2dd4bf" stroke-opacity="0.48" stroke-width="1.6" class="wave" />
 
   <!-- Outer & inner brass frame -->
   <rect x="2" y="2" width="{w-4}" height="{h-4}" rx="15" fill="none" stroke="url(#brassGold)" stroke-width="1.8" />
@@ -308,13 +308,13 @@ def build_hero(fp: FontPack) -> None:
   <!-- Center serif lettering & brass ornament -->
   <g>{title}</g>
   <!-- Left & right waveform tick ornaments flanking the name -->
-  <polyline points="172,118 192,118 198,108 204,128 210,112 216,122 222,118 242,118" fill="none" stroke="#b08d57" stroke-opacity="0.65" stroke-width="1.3" />
-  <polyline points="718,118 738,118 744,108 750,128 756,112 762,122 768,118 788,118" fill="none" stroke="#b08d57" stroke-opacity="0.65" stroke-width="1.3" />
-  <line x1="255" y1="150" x2="705" y2="150" stroke="url(#brassGold)" stroke-opacity="0.65" stroke-width="1.2" />
+  <polyline points="148,118 168,118 174,108 180,128 186,112 192,122 198,118 218,118" fill="none" stroke="#b08d57" stroke-opacity="0.65" stroke-width="1.3" />
+  <polyline points="682,118 702,118 708,108 714,128 720,112 726,122 732,118 752,118" fill="none" stroke="#b08d57" stroke-opacity="0.65" stroke-width="1.3" />
+  <line x1="225" y1="150" x2="675" y2="150" stroke="url(#brassGold)" stroke-opacity="0.65" stroke-width="1.2" />
   <g>{role}</g>
 
   <!-- Location / degree pill -->
-  <rect x="{pill_x:.1f}" y="198" width="{pill_w:.1f}" height="32" rx="16" fill="#0b1529" fill-opacity="0.9" stroke="#b08d57" stroke-opacity="0.72" stroke-width="1.1" />
+  <rect x="{pill_x:.1f}" y="201" width="{pill_w:.1f}" height="34" rx="17" fill="#0b1529" fill-opacity="0.9" stroke="#b08d57" stroke-opacity="0.72" stroke-width="1.1" />
   <g>{pill_txt}</g>
 </svg>
 '''
@@ -323,25 +323,25 @@ def build_hero(fp: FontPack) -> None:
 
 def build_section_divider(fp: FontPack, filename: str, number: str, title: str, subtitle: str) -> None:
     reg = GlyphRegistry(fp)
-    w, h = 820, 56
-    num_p = reg.render_text("mono_bold", number, 18, 28, 13.5, "#2dd4bf", tracking=0.8)
-    title_p = reg.render_text("serif", title, 64, 31, 27.0, "#fef3c7", tracking=1.0)
-    sub_p = reg.render_text("sans", subtitle, w - 18, 30, 14.0, "#d4b47c", align="right")
-    title_end = 64 + fp.text_width("serif", title, 27.0, tracking=1.0) + 18
-    sub_start = w - 18 - fp.text_width("sans", subtitle, 14.0) - 18
+    w, h = 680, 56
+    num_p = reg.render_text("mono_bold", number, 18, 29, 14.5, "#2dd4bf", tracking=0.8)
+    title_p = reg.render_text("serif", title, 64, 32, 26.5, "#fef3c7", tracking=0.8)
+    sub_p = reg.render_text("sans", subtitle, w - 18, 31, 15.2, "#d4b47c", align="right")
+    title_end = 64 + fp.text_width("serif", title, 26.5, tracking=0.8) + 16
+    sub_start = w - 18 - fp.text_width("sans", subtitle, 15.2) - 16
     line_svg = ""
-    if sub_start > title_end + 20:
-        line_svg = f'<line x1="{title_end:.1f}" y1="24" x2="{sub_start:.1f}" y2="24" stroke="#b08d57" stroke-opacity="0.52" stroke-width="1.1" />'
+    if sub_start > title_end + 18:
+        line_svg = f'<line x1="{title_end:.1f}" y1="25" x2="{sub_start:.1f}" y2="25" stroke="#b08d57" stroke-opacity="0.52" stroke-width="1.1" />'
 
     aria_sec = html.escape(title, quote=True)
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{aria_sec}">
   <defs>{reg.defs_xml()}</defs>
   <rect width="{w}" height="{h}" rx="10" fill="#0b1324" fill-opacity="0.88" />
   <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="9" fill="none" stroke="#b08d57" stroke-opacity="0.38" stroke-width="1" />
-  <circle cx="50" cy="24" r="3" fill="#86efac" />
+  <circle cx="50" cy="25" r="3" fill="#86efac" />
   <g>{num_p}{title_p}{sub_p}</g>
   {line_svg}
-  <line x1="18" y1="45" x2="{w-18}" y2="45" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="1" />
+  <line x1="18" y1="46" x2="{w-18}" y2="46" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="1" />
 </svg>
 '''
     (ASSETS / filename).write_text(svg, encoding="utf-8")
@@ -503,7 +503,7 @@ def build_skill_card(
 
 
 def build_achievement_cards(fp: FontPack) -> None:
-    w, h = 440, 206
+    w, h = 440, 232
 
     def make_ach(filename: str, eyebrow: str, heading: str, entries: list[tuple[str, str, str]], accent: str) -> None:
         reg = GlyphRegistry(fp)
@@ -563,10 +563,10 @@ def build_contact_buttons_and_footer(fp: FontPack) -> None:
     ]
     for fn, label, value, accent in buttons:
         w = 278 if fn == "btn-email.svg" else 224
-        h = 62
+        h = 72
         reg = GlyphRegistry(fp)
-        lp = reg.render_text("mono_bold", label, 20, 24, 11.2, "#d4b47c", tracking=1.1)
-        vp = reg.render_text("sans_bold", value, 20, 46, 14.8, "#fef3c7")
+        lp = reg.render_text("mono_bold", label, 26, 27, 11.4, "#d4b47c", tracking=1.1)
+        vp = reg.render_text("sans_bold", value, 26, 51, 14.8, "#fef3c7")
         aria = html.escape(f"{label}: {value}", quote=True)
         svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{aria}">
 {brass_card_shell(w, h, "btBg", "btGlow", accent)}
@@ -580,23 +580,23 @@ def build_contact_buttons_and_footer(fp: FontPack) -> None:
         (ASSETS / fn).write_text(svg, encoding="utf-8")
 
     # Footer wave banner
-    w, h = 820, 68
+    w, h = 680, 68
     reg = GlyphRegistry(fp)
     ft = reg.render_text(
         "serif",
         "Ship small. Measure honestly. Keep tuning the signal.",
         w / 2,
-        36,
-        18.0,
+        35,
+        20.0,
         "#fef3c7",
         align="center",
-        opacity=0.9,
+        opacity=0.92,
     )
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Observatory Footer">
   <defs>{reg.defs_xml()}</defs>
   <rect width="{w}" height="{h}" rx="12" fill="#0b1324" />
   <rect x="1.2" y="1.2" width="{w-2.4:.1f}" height="{h-2.4:.1f}" rx="11" fill="none" stroke="#b08d57" stroke-opacity="0.4" stroke-width="1.2" />
-  <path d="M24 52 C110 52, 165 40, 220 52 C275 64, 330 40, 390 52 C450 64, 510 40, 570 52 C630 64, 700 40, 796 52" fill="none" stroke="#2dd4bf" stroke-opacity="0.34" stroke-width="1.4" />
+  <path d="M24 52 C110 52, 165 40, 210 52 C255 64, 300 40, 345 52 C390 64, 445 40, 490 52 C535 64, 590 40, 656 52" fill="none" stroke="#2dd4bf" stroke-opacity="0.34" stroke-width="1.4" />
   <g>{ft}</g>
 </svg>
 '''
