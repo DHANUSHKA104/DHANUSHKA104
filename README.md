@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://dhanushka104.github.io/DHANUSHKA104/"><img src="https://img.shields.io/badge/Interactive%20Portfolio-Light%20%2F%20Dark%20%2B%20Live%20Bot-c0396b?style=for-the-badge&labelColor=4a1d45" alt="Interactive Portfolio" /></a>
   <img src="https://img.shields.io/badge/B.E.%20ECE-2024--2028-c0396b?style=for-the-badge&labelColor=4a1d45" alt="B.E. ECE 2024-2028" />
   <img src="https://img.shields.io/badge/V.S.B.%20Engineering%20College-Karur-8c6bc4?style=for-the-badge&labelColor=4a1d45" alt="V.S.B. Engineering College, Karur" />
   <img src="https://img.shields.io/badge/Infosys%20Springboard-7.0%20(Java)-d96b43?style=for-the-badge&labelColor=4a1d45" alt="Infosys Springboard Virtual Internship 7.0 (Java)" />
@@ -78,7 +79,12 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/dhanushka-k-s-2b435a378"><img src="https://img.shields.io/badge/LinkedIn-Connect-c0396b?style=for-the-badge&labelColor=4a1d45&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:dhanushka1042007@gmail.com"><img src="https://img.shields.io/badge/Email-dhanushka1042007%40gmail.com-8c6bc4?style=for-the-badge&labelColor=4a1d45&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:dhanushka1042007@gmail.com"><img src="https://img.shields.io/badge/Email-Send%20Mail-8c6bc4?style=for-the-badge&labelColor=4a1d45&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://dhanushka104.github.io/DHANUSHKA104/"><img src="https://img.shields.io/badge/Portfolio-Live%20Interactive%20Site-d96b43?style=for-the-badge&labelColor=4a1d45" alt="Live Interactive Site" /></a>
+</p>
+
+<p align="center">
+  <code>dhanushka1042007@gmail.com</code>
 </p>
 
 <p align="center">
