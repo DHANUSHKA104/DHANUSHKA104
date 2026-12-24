@@ -1,43 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 265" width="680" height="265" role="img" aria-label="Currently Building">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" role="img" aria-label="Now">
   <defs>
-    <linearGradient id="cardBgB" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#afc8c7" />
-      <stop offset="55%" stop-color="#92b0bd" />
-      <stop offset="100%" stop-color="#7693a7" />
-    </linearGradient>
-    <linearGradient id="goldBorderB" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#dfc387" />
-      <stop offset="50%" stop-color="#f2ddb0" />
-      <stop offset="100%" stop-color="#c4a25e" />
-    </linearGradient>
+    <radialGradient id="cardGlowB" cx="50%" cy="-20%" r="85%">
+      <stop offset="0%" stop-color="#b79ae0" stop-opacity="0.26" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
     <style>
-      .eyebrow { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; fill: #f9ebc9; letter-spacing: 1.4px; }
-      .heading { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #12242d; }
-      .itemTitle { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #132730; }
-      .itemSub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #1e3742; }
-      .pulse { animation: ping 2.4s ease-in-out infinite; }
-      @keyframes ping { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      .card { fill: #ffffff; stroke: #efd3e2; }
+      .ink { fill: #4a1d45; }
+      .pill { fill: #c0396b; }
+      .pillText { fill: #fdf8fa; font-family: Georgia, "Times New Roman", serif; font-size: 24px; font-weight: 700; }
+      .t { font-family: Georgia, "Times New Roman", serif; font-size: 17px; font-weight: 700; }
+      .s { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 14.5px; opacity: 0.92; }
+      .dot { fill: #c0396b; }
+      @media (prefers-color-scheme: dark) {
+        .card { fill: #2c1830; stroke: #553254; }
+        .ink { fill: #fbe9f2; }
+        .pill { fill: #ff7fae; }
+        .pillText { fill: #1c0f1d; }
+        .dot { fill: #ff7fae; }
+      }
     </style>
   </defs>
-  <rect width="680" height="265" rx="14" fill="url(#cardBgB)" />
-  <rect x="1.5" y="1.5" width="677" height="262" rx="13" fill="none" stroke="url(#goldBorderB)" stroke-width="2" />
-  <g fill="none" stroke="#f5e4bc" stroke-opacity="0.25" stroke-width="1.2">
-    <circle cx="630" cy="230" r="85" />
-    <circle cx="630" cy="230" r="135" />
-  </g>
-  <text x="28" y="38" class="eyebrow">02 // ACTIVE FOCUS</text>
-  <text x="28" y="68" class="heading">Currently Building</text>
-  <line x1="28" y1="84" x2="112" y2="84" stroke="#f2d594" stroke-width="2.5" stroke-linecap="round" />
+  <rect x="1" y="1" width="678" height="248" rx="24" class="card" stroke-width="1.5" />
+  <rect x="1" y="1" width="678" height="248" rx="24" fill="url(#cardGlowB)" />
 
-  <circle cx="34" cy="113" r="4.5" fill="#fff5d6" class="pulse" />
-  <text x="48" y="117" class="itemTitle">Cloud Security Monitoring System (Infosys 7.0)</text>
-  <text x="48" y="135" class="itemSub">Auth, RBAC, incident playbooks, alert detection &amp; reports (Team Lead)</text>
+  <rect x="28" y="24" width="112" height="40" rx="20" class="pill" />
+  <text x="84" y="52" text-anchor="middle" class="pillText">Now</text>
 
-  <circle cx="34" cy="161" r="4" fill="#f3d89b" />
-  <text x="48" y="165" class="itemTitle">AI Agents, Reliability &amp; Embedded Systems</text>
-  <text x="48" y="183" class="itemSub">MCP + Gemini tooling, crash-consistency testing &amp; ESP32 DSP</text>
+  <circle cx="38" cy="96" r="5" class="dot" />
+  <text x="54" y="101" class="t ink">Building — <tspan font-weight="400" class="s ink">Cloud Security Monitoring at Infosys Springboard 7.0</tspan></text>
 
-  <circle cx="34" cy="209" r="4" fill="#f3d89b" />
-  <text x="48" y="213" class="itemTitle">Java, DSA, UI/UX &amp; Research</text>
-  <text x="48" y="231" class="itemSub">Working toward an IEEE publication &amp; sharper interfaces</text>
+  <circle cx="38" cy="144" r="5" fill="#b79ae0" />
+  <text x="54" y="149" class="t ink">Learning — <tspan font-weight="400" class="s ink">Java properly, DSA, and thoughtful UI/UX</tspan></text>
+
+  <circle cx="38" cy="192" r="5" fill="#f59e7b" />
+  <text x="54" y="197" class="t ink">Ask me about — <tspan font-weight="400" class="s ink">AI agents, full-stack web, and ESP32 hardware</tspan></text>
 </svg>

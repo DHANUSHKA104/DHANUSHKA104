@@ -1,18 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 90" width="1400" height="90" role="img" aria-label="Footer Wave">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 90" width="1400" height="90" role="img" aria-label="Footer">
   <defs>
-    <linearGradient id="ftBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#c9e3d5" />
-      <stop offset="50%" stop-color="#a5c4c4" />
-      <stop offset="100%" stop-color="#7996aa" />
+    <linearGradient id="ftLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b79ae0" />
+      <stop offset="50%" stop-color="#c0396b" />
+      <stop offset="100%" stop-color="#f59e7b" />
     </linearGradient>
-    <linearGradient id="ftGold" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e3c584" stop-opacity="0.2" />
-      <stop offset="50%" stop-color="#fff0c6" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#e3c584" stop-opacity="0.2" />
-    </linearGradient>
+    <style>
+      .bg { fill: #fdf8fa; stroke: #efd3e2; }
+      .ink { fill: #4a1d45; }
+      .txt { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; font-weight: 700; letter-spacing: 1.6px; }
+      @media (prefers-color-scheme: dark) {
+        .bg { fill: #1c0f1d; stroke: #553254; }
+        .ink { fill: #fbe9f2; }
+      }
+    </style>
   </defs>
-  <rect width="1400" height="90" rx="12" fill="url(#ftBg)" />
-  <path d="M 0 54 Q 350 18 700 48 T 1400 38" fill="none" stroke="url(#ftGold)" stroke-width="2" />
-  <path d="M 0 62 Q 350 32 700 56 T 1400 48" fill="none" stroke="#f5e4bc" stroke-opacity="0.45" stroke-width="1.2" />
-  <text x="700" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1b323c" letter-spacing="1.8">BUILDING ACROSS HARDWARE, AI &amp; CLEAN INTERFACES</text>
+  <rect x="1" y="1" width="1398" height="88" rx="22" class="bg" stroke-width="1.5" />
+  <path d="M 0 58 Q 350 22 700 50 T 1400 40" fill="none" stroke="url(#ftLine)" stroke-width="2.5" stroke-opacity="0.85" />
+  <path d="M 0 66 Q 350 36 700 60 T 1400 52" fill="none" stroke="#b79ae0" stroke-width="1.3" stroke-opacity="0.45" />
+  <text x="700" y="34" text-anchor="middle" class="txt ink">I BUILD THINGS THAT SENSE AND THINK · KARUR, INDIA</text>
 </svg>
