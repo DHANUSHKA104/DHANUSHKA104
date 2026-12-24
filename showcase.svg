@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 560" width="1400" height="560" role="img" aria-label="Dhanushka K S — Engineering Architecture Showcase">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="32%">
+      <stop offset="0%" stop-color="#c9e3d5" />
+      <stop offset="48%" stop-color="#a5c4c4" />
+      <stop offset="100%" stop-color="#7996aa" />
+    </linearGradient>
+
+    <radialGradient id="mistGlow" cx="18%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#f5f8f2" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#c9e3d5" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="goldCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8e6" />
+      <stop offset="55%" stop-color="#e3c17a" />
+      <stop offset="100%" stop-color="#c29b50" stop-opacity="0.92" />
+    </radialGradient>
+
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#dfc283" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#f0d9a2" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#d4b16e" stop-opacity="0.45" />
+    </linearGradient>
+
+    <linearGradient id="dropletGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f6e0ae" stop-opacity="0" />
+      <stop offset="85%" stop-color="#f6e0ae" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#fff7dc" stop-opacity="1" />
+    </linearGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="wideGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Curved signal paths across 9 engineering builds -->
+    <path id="p12" d="M 86 280 C 210 280, 275 110, 412 110" fill="none" />
+    <path id="p13" d="M 86 280 L 412 280" fill="none" />
+    <path id="p14" d="M 86 280 C 210 280, 275 450, 412 450" fill="none" />
+    <path id="p25" d="M 412 110 C 545 110, 620 110, 752 110" fill="none" />
+    <path id="p36" d="M 412 280 C 545 280, 620 280, 752 280" fill="none" />
+    <path id="p47" d="M 412 450 C 545 450, 620 450, 752 450" fill="none" />
+    <path id="p58" d="M 752 110 C 895 110, 960 185, 1088 185" fill="none" />
+    <path id="p68" d="M 752 280 C 895 280, 960 185, 1088 185" fill="none" />
+    <path id="p69" d="M 752 280 C 895 280, 960 375, 1088 375" fill="none" />
+    <path id="p79" d="M 752 450 C 895 450, 960 375, 1088 375" fill="none" />
+
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #162a34; letter-spacing: 0.2px; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 500; fill: #2c4854; }
+      .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #6c4f1d; letter-spacing: 0.6px; }
+      .ripple1 { transform-origin: 86px 280px; animation: pulseRing 5.5s ease-out infinite; }
+      .ripple2 { transform-origin: 86px 280px; animation: pulseRing 5.5s ease-out 1.8s infinite; }
+      .ripple3 { transform-origin: 86px 280px; animation: pulseRing 5.5s ease-out 3.6s infinite; }
+      .drop1 { animation: dropFloat 6s ease-in-out infinite; }
+      .drop2 { animation: dropFloat 7.5s ease-in-out 1.5s infinite; }
+      .drop3 { animation: dropFloat 5.5s ease-in-out 3s infinite; }
+      @keyframes pulseRing {
+        0% { transform: scale(0.35); opacity: 0.85; }
+        100% { transform: scale(2.4); opacity: 0; }
+      }
+      @keyframes dropFloat {
+        0%, 100% { transform: translateY(0px); opacity: 0.75; }
+        50% { transform: translateY(14px); opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1400" height="560" rx="16" fill="url(#bgGrad)" />
+  <rect width="1400" height="560" rx="16" fill="url(#mistGlow)" />
+
+  <g fill="none" stroke="#f3dfb2" stroke-opacity="0.28" stroke-width="1.3">
+    <circle cx="86" cy="280" r="140" />
+    <circle cx="86" cy="280" r="220" />
+    <circle cx="86" cy="280" r="305" />
+    <circle cx="1310" cy="100" r="210" stroke-opacity="0.2" />
+    <circle cx="1310" cy="100" r="285" stroke-opacity="0.14" />
+  </g>
+
+  <!-- Copper-Gold Light Droplets -->
+  <g class="drop1">
+    <line x1="690" y1="16" x2="690" y2="62" stroke="url(#dropletGrad)" stroke-width="1.6" />
+    <circle cx="690" cy="64" r="2.6" fill="#fff6db" filter="url(#softGlow)" />
+  </g>
+  <g class="drop2">
+    <line x1="1030" y1="14" x2="1030" y2="82" stroke="url(#dropletGrad)" stroke-width="1.8" />
+    <circle cx="1030" cy="84" r="3" fill="#fff6db" filter="url(#softGlow)" />
+  </g>
+  <g class="drop3">
+    <line x1="1295" y1="30" x2="1295" y2="94" stroke="url(#dropletGrad)" stroke-width="1.5" />
+    <circle cx="1295" cy="96" r="2.6" fill="#fff6db" filter="url(#softGlow)" />
+  </g>
+
+  <!-- Expanding Ripples on Hub 01 -->
+  <circle class="ripple1" cx="86" cy="280" r="80" fill="none" stroke="#f7e3b5" stroke-width="2" />
+  <circle class="ripple2" cx="86" cy="280" r="80" fill="none" stroke="#f7e3b5" stroke-width="1.8" />
+  <circle class="ripple3" cx="86" cy="280" r="80" fill="none" stroke="#f7e3b5" stroke-width="1.5" />
+
+  <!-- Signal Pathways -->
+  <g stroke="url(#goldStroke)" stroke-width="1.7" fill="none">
+    <use href="#p12" />
+    <use href="#p13" />
+    <use href="#p14" />
+    <use href="#p25" />
+    <use href="#p36" />
+    <use href="#p47" />
+    <use href="#p58" />
+    <use href="#p68" stroke-dasharray="5 6" stroke-opacity="0.6" />
+    <use href="#p69" stroke-dasharray="5 6" stroke-opacity="0.6" />
+    <use href="#p79" />
+  </g>
+
+  <!-- Traveling Signal Pulses -->
+  <circle r="3.4" fill="#fff9e8" filter="url(#softGlow)">
+    <animateMotion dur="4.0s" repeatCount="indefinite"><mpath href="#p12" /></animateMotion>
+  </circle>
+  <circle r="3.4" fill="#fff9e8" filter="url(#softGlow)">
+    <animateMotion dur="3.6s" begin="0.8s" repeatCount="indefinite"><mpath href="#p13" /></animateMotion>
+  </circle>
+  <circle r="3.4" fill="#fff9e8" filter="url(#softGlow)">
+    <animateMotion dur="4.2s" begin="1.6s" repeatCount="indefinite"><mpath href="#p14" /></animateMotion>
+  </circle>
+  <circle r="3.1" fill="#fff9e8" filter="url(#softGlow)">
+    <animateMotion dur="3.7s" begin="0.4s" repeatCount="indefinite"><mpath href="#p25" /></animateMotion>
+  </circle>
+  <circle r="3.1" fill="#fff9e8" filter="url(#softGlow)">
+    <animateMotion dur="3.9s" begin="1.9s" repeatCount="indefinite"><mpath href="#p36" /></animateMotion>
+  </circle>
+  <circle r="3.1" fill="#fff9e8" filter="url(#softGlow)">
+    <animateMotion dur="4.1s" begin="1.1s" repeatCount="indefinite"><mpath href="#p58" /></animateMotion>
+  </circle>
+  <circle r="3.1" fill="#fff9e8" filter="url(#softGlow)">
+    <animateMotion dur="4.3s" begin="2.4s" repeatCount="indefinite"><mpath href="#p79" /></animateMotion>
+  </circle>
+
+  <!-- 01: LEAD PROJECT -->
+  <g>
+    <circle cx="86" cy="280" r="32" fill="#f7f1e1" fill-opacity="0.35" stroke="#edd092" stroke-width="2" filter="url(#wideGlow)" />
+    <circle cx="86" cy="280" r="22" fill="none" stroke="#e4c27c" stroke-width="1.2" stroke-dasharray="4 4" />
+    <circle cx="86" cy="280" r="11" fill="url(#goldCore)" filter="url(#softGlow)" />
+    <text x="130" y="250" class="tag">01 · INFOSYS SPRINGBOARD 7.0</text>
+    <text x="130" y="274" class="title">Cloud Security</text>
+    <text x="130" y="294" class="title">Monitoring System</text>
+    <text x="130" y="316" class="sub">Java · Spring Boot · React · Playbooks</text>
+  </g>
+
+  <!-- 02: TWIGGY GENIE -->
+  <g>
+    <circle cx="412" cy="110" r="19" fill="#eef6f2" fill-opacity="0.45" stroke="#dfc07f" stroke-width="1.8" />
+    <circle cx="412" cy="110" r="7.5" fill="url(#goldCore)" filter="url(#softGlow)" />
+    <text x="442" y="92" class="tag">02 · RECENT · AI AGENT</text>
+    <text x="442" y="114" class="title">Twiggy Genie</text>
+    <text x="442" y="134" class="sub">Python · MCP · Gemini API</text>
+  </g>
+
+  <!-- 03: POWERCUT -->
+  <g>
+    <circle cx="412" cy="280" r="19" fill="#eef6f2" fill-opacity="0.45" stroke="#dfc07f" stroke-width="1.8" />
+    <circle cx="412" cy="280" r="7.5" fill="url(#goldCore)" filter="url(#softGlow)" />
+    <text x="442" y="262" class="tag">03 · RECENT · RELIABILITY</text>
+    <text x="442" y="284" class="title">PowerCut</text>
+    <text x="442" y="304" class="sub">JS · Crash-Consistency Testing</text>
+  </g>
+
+  <!-- 04: GMIRE -->
+  <g>
+    <circle cx="412" cy="450" r="19" fill="#eef6f2" fill-opacity="0.45" stroke="#dfc07f" stroke-width="1.8" />
+    <circle cx="412" cy="450" r="7.5" fill="url(#goldCore)" filter="url(#softGlow)" />
+    <text x="442" y="432" class="tag">04 · ML PREDICTION</text>
+    <text x="442" y="454" class="title">GMIRE Pipeline AI</text>
+    <text x="442" y="474" class="sub">Python · Failure Prediction</text>
+  </g>
+
+  <!-- 05: MEMORYVERSE AI -->
+  <g>
+    <circle cx="752" cy="110" r="19" fill="#e9f2f4" fill-opacity="0.42" stroke="#dfc07f" stroke-width="1.8" />
+    <circle cx="752" cy="110" r="7.5" fill="url(#goldCore)" filter="url(#softGlow)" />
+    <text x="782" y="92" class="tag">05 · RAG &amp; KNOWLEDGE</text>
+    <text x="782" y="114" class="title">MemoryVerse AI</text>
+    <text x="782" y="134" class="sub">FastAPI · ChromaDB · 12-Layer</text>
+  </g>
+
+  <!-- 06: CLASSORBIT -->
+  <g>
+    <circle cx="752" cy="280" r="19" fill="#e9f2f4" fill-opacity="0.42" stroke="#dfc07f" stroke-width="1.8" />
+    <circle cx="752" cy="280" r="7.5" fill="url(#goldCore)" filter="url(#softGlow)" />
+    <text x="782" y="262" class="tag">06 · FULL-STACK</text>
+    <text x="782" y="284" class="title">ClassOrbit</text>
+    <text x="782" y="304" class="sub">React 19 · Tailwind · AI Planner</text>
+  </g>
+
+  <!-- 07: CAREERMIND AI -->
+  <g>
+    <circle cx="752" cy="450" r="19" fill="#e9f2f4" fill-opacity="0.42" stroke="#dfc07f" stroke-width="1.8" />
+    <circle cx="752" cy="450" r="7.5" fill="url(#goldCore)" filter="url(#softGlow)" />
+    <text x="782" y="432" class="tag">07 · AI CAREER</text>
+    <text x="782" y="454" class="title">DKS-CareerMind-AI</text>
+    <text x="782" y="474" class="sub">Python · Streamlit · Resume AI</text>
+  </g>
+
+  <!-- 08: EDGESAFE AI & SIH -->
+  <g>
+    <circle cx="1088" cy="185" r="19" fill="#e6eff5" fill-opacity="0.42" stroke="#dfc07f" stroke-width="1.8" />
+    <circle cx="1088" cy="185" r="7.5" fill="url(#goldCore)" filter="url(#softGlow)" />
+    <text x="1118" y="167" class="tag">08 · INNOVENT-27 TOP 108</text>
+    <text x="1118" y="189" class="title">EdgeSafe AI &amp; IndusPath</text>
+    <text x="1118" y="209" class="sub">YOLOv8 Safety · SIH 2026 MSME</text>
+  </g>
+
+  <!-- 09: HARDWARE (SONICVANE & FIRE/SMOKE) -->
+  <g>
+    <circle cx="1088" cy="375" r="19" fill="#e6eff5" fill-opacity="0.42" stroke="#dfc07f" stroke-width="1.8" />
+    <circle cx="1088" cy="375" r="7.5" fill="url(#goldCore)" filter="url(#softGlow)" />
+    <text x="1118" y="357" class="tag">09 · EMBEDDED HARDWARE</text>
+    <text x="1118" y="379" class="title">SonicVane &amp; Fire Alert</text>
+    <text x="1118" y="399" class="sub">ESP32 INMP441 · Arduino SIM800L</text>
+  </g>
+</svg>

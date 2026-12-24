@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 90" width="1400" height="90" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="ftBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c9e3d5" />
+      <stop offset="50%" stop-color="#a5c4c4" />
+      <stop offset="100%" stop-color="#7996aa" />
+    </linearGradient>
+    <linearGradient id="ftGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e3c584" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#fff0c6" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#e3c584" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="90" rx="12" fill="url(#ftBg)" />
+  <path d="M 0 54 Q 350 18 700 48 T 1400 38" fill="none" stroke="url(#ftGold)" stroke-width="2" />
+  <path d="M 0 62 Q 350 32 700 56 T 1400 48" fill="none" stroke="#f5e4bc" stroke-opacity="0.45" stroke-width="1.2" />
+  <text x="700" y="34" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1b323c" letter-spacing="1.8">BUILDING ACROSS HARDWARE, AI &amp; CLEAN INTERFACES</text>
+</svg>
