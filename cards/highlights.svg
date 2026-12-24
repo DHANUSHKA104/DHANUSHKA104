@@ -1,42 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 195" width="1400" height="195" role="img" aria-label="Achievements">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 210" width="1400" height="210" role="img" aria-label="Achievements">
   <defs>
+    <radialGradient id="aGlow" cx="50%" cy="-25%" r="85%">
+      <stop offset="0%" stop-color="#f59e7b" stop-opacity="0.22" />
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
     <style>
-      .bg { fill: #fdf8fa; stroke: #efd3e2; }
+      .wrap { fill: #fdf8fa; stroke: #efd3e2; }
+      .card { fill: #ffffff; stroke: #efd3e2; }
       .ink { fill: #4a1d45; }
-      .rose { fill: #c0396b; }
-      .h { font-family: Georgia, "Times New Roman", serif; font-size: 28px; font-weight: 700; }
-      .t { font-family: Georgia, "Times New Roman", serif; font-size: 16.5px; font-weight: 700; }
-      .s { font-family: system-ui, -apple-system, sans-serif; font-size: 13.5px; opacity: 0.9; }
-      .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; font-weight: 700; letter-spacing: 0.8px; }
-      .div { stroke: #efd3e2; }
+      .h { font-family: Georgia, "Times New Roman", serif; font-size: 32px; font-weight: 700; }
+      .t { font-family: Georgia, "Times New Roman", serif; font-size: 20px; font-weight: 700; }
+      .p { font-family: system-ui, -apple-system, sans-serif; font-size: 14.5px; opacity: 0.92; }
       @media (prefers-color-scheme: dark) {
-        .bg { fill: #2c1830; stroke: #553254; }
+        .wrap { fill: #1c0f1d; stroke: #553254; }
+        .card { fill: #2c1830; stroke: #553254; }
         .ink { fill: #fbe9f2; }
-        .rose { fill: #ff7fae; }
-        .div { stroke: #553254; }
       }
     </style>
   </defs>
-  <rect x="1" y="1" width="1398" height="193" rx="24" class="bg" stroke-width="1.5" />
-  <text x="700" y="46" text-anchor="middle" class="h ink"><tspan fill="#f59e7b">✦ </tspan>Achievements &amp; Journey<tspan fill="#f59e7b"> ✦</tspan></text>
+  <rect x="1" y="1" width="1398" height="208" rx="24" class="wrap" stroke-width="1.5" />
+  <text x="700" y="48" text-anchor="middle" class="h ink"><tspan fill="#f59e7b">✦ </tspan>Achievements<tspan fill="#f59e7b"> ✦</tspan></text>
 
-  <line x1="350" y1="68" x2="350" y2="170" class="div" stroke-width="1.5" />
-  <line x1="700" y1="68" x2="700" y2="170" class="div" stroke-width="1.5" />
-  <line x1="1050" y1="68" x2="1050" y2="170" class="div" stroke-width="1.5" />
-
-  <text x="36" y="88" class="tag rose">3RD PLACE</text>
-  <text x="36" y="118" class="t ink">INNOVISION 2026</text>
-  <text x="36" y="142" class="s ink">Paper presentation, V.S.B. College</text>
-
-  <text x="386" y="88" class="tag rose">TOP 108 OF 7,500+</text>
-  <text x="386" y="118" class="t ink">Tata Technologies InnoVent-27</text>
-  <text x="386" y="142" class="s ink">EdgeSafe AI safety system</text>
-
-  <text x="736" y="88" class="tag rose">ZONAL ROUND</text>
-  <text x="736" y="118" class="t ink">Women Who Master 2026</text>
-  <text x="736" y="142" class="s ink">Logitech × Aspire For Her, Bengaluru</text>
-
-  <text x="1086" y="88" class="tag rose">INTERNSHIPS &amp; TRAINING</text>
-  <text x="1086" y="118" class="t ink">Infosys 7.0 · Krish Tec</text>
-  <text x="1086" y="142" class="s ink">Pega 60h · BSNL Salem (2025)</text>
+  <g transform="translate(34, 72)">
+    <rect width="428" height="112" rx="20" class="card" stroke-width="1.2" />
+    <rect width="428" height="112" rx="20" fill="url(#aGlow)" />
+    <text x="24" y="42" class="t ink">3rd place</text>
+    <text x="24" y="72" class="p ink">Paper presentation, INNOVISION 2026</text>
+  </g>
+  <g transform="translate(486, 72)">
+    <rect width="428" height="112" rx="20" class="card" stroke-width="1.2" />
+    <rect width="428" height="112" rx="20" fill="url(#aGlow)" />
+    <text x="24" y="42" class="t ink">Top 108</text>
+    <text x="24" y="72" class="p ink">Of 7,500+ teams, Tata Technologies InnoVent-27</text>
+  </g>
+  <g transform="translate(938, 72)">
+    <rect width="428" height="112" rx="20" class="card" stroke-width="1.2" />
+    <rect width="428" height="112" rx="20" fill="url(#aGlow)" />
+    <text x="24" y="42" class="t ink">Zonal Round</text>
+    <text x="24" y="72" class="p ink">Logitech × Aspire For Her Women Who Master, 2026</text>
+  </g>
 </svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 295" width="1400" height="295" role="img" aria-label="Journey">
+  <defs>
+    <radialGradient id="jGlow" cx="50%" cy="-25%" r="85%">
+      <stop offset="0%" stop-color="#b79ae0" stop-opacity="0.22" />
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .wrap { fill: #fdf8fa; stroke: #efd3e2; }
+      .card { fill: #ffffff; stroke: #efd3e2; }
+      .ink { fill: #4a1d45; }
+      .h { font-family: Georgia, "Times New Roman", serif; font-size: 32px; font-weight: 700; }
+      .t { font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700; }
+      .p { font-family: system-ui, -apple-system, sans-serif; font-size: 14.5px; opacity: 0.92; }
+      @media (prefers-color-scheme: dark) {
+        .wrap { fill: #1c0f1d; stroke: #553254; }
+        .card { fill: #2c1830; stroke: #553254; }
+        .ink { fill: #fbe9f2; }
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1398" height="293" rx="24" class="wrap" stroke-width="1.5" />
+  <rect x="34" y="22" width="10" height="34" rx="4" fill="#b79ae0" />
+  <text x="58" y="49" class="h ink">Journey</text>
+
+  <g transform="translate(34, 72)">
+    <rect width="656" height="90" rx="20" class="card" stroke-width="1.2" />
+    <rect width="656" height="90" rx="20" fill="url(#jGlow)" />
+    <text x="24" y="35" class="t ink">Infosys Springboard</text>
+    <text x="24" y="63" class="p ink">Virtual Internship 7.0 in Java, ongoing. Team lead on cloud security monitoring.</text>
+  </g>
+  <g transform="translate(710, 72)">
+    <rect width="656" height="90" rx="20" class="card" stroke-width="1.2" />
+    <rect width="656" height="90" rx="20" fill="url(#jGlow)" />
+    <text x="24" y="35" class="t ink">Krish Tec, Coimbatore</text>
+    <text x="24" y="63" class="p ink">IoT Product Design and Testing internship, June 2026</text>
+  </g>
+  <g transform="translate(34, 178)">
+    <rect width="656" height="90" rx="20" class="card" stroke-width="1.2" />
+    <rect width="656" height="90" rx="20" fill="url(#jGlow)" />
+    <text x="24" y="35" class="t ink">Pega National Internship</text>
+    <text x="24" y="63" class="p ink">60-hour programme with SmartBridge, 2026</text>
+  </g>
+  <g transform="translate(710, 178)">
+    <rect width="656" height="90" rx="20" class="card" stroke-width="1.2" />
+    <rect width="656" height="90" rx="20" fill="url(#jGlow)" />
+    <text x="24" y="35" class="t ink">BSNL Salem</text>
+    <text x="24" y="63" class="p ink">Telecommunication fundamentals training, June 2025</text>
+  </g>
+</svg>

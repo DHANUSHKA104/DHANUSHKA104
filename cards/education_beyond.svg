@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 410" width="1400" height="410" role="img" aria-label="Education and Beyond code">
+  <defs>
+    <radialGradient id="eGlow" cx="50%" cy="-25%" r="85%">
+      <stop offset="0%" stop-color="#e58fb4" stop-opacity="0.2" />
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .wrap { fill: #fdf8fa; stroke: #efd3e2; }
+      .card { fill: #ffffff; stroke: #efd3e2; }
+      .ink { fill: #4a1d45; }
+      .rose { fill: #c0396b; }
+      .h { font-family: Georgia, "Times New Roman", serif; font-size: 32px; font-weight: 700; }
+      .t { font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700; }
+      .p { font-family: system-ui, -apple-system, sans-serif; font-size: 14.5px; opacity: 0.92; }
+      @media (prefers-color-scheme: dark) {
+        .wrap { fill: #1c0f1d; stroke: #553254; }
+        .card { fill: #2c1830; stroke: #553254; }
+        .ink { fill: #fbe9f2; }
+        .rose { fill: #ff7fae; }
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1398" height="408" rx="24" class="wrap" stroke-width="1.5" />
+
+  <!-- Education (double lilac rule) -->
+  <line x1="34" y1="20" x2="1366" y2="20" stroke="#b79ae0" stroke-width="1.5" />
+  <line x1="34" y1="25" x2="1366" y2="25" stroke="#b79ae0" stroke-width="1.5" />
+  <text x="700" y="60" text-anchor="middle" class="h ink">Education</text>
+  <line x1="34" y1="72" x2="1366" y2="72" stroke="#b79ae0" stroke-width="1.5" />
+  <line x1="34" y1="77" x2="1366" y2="77" stroke="#b79ae0" stroke-width="1.5" />
+
+  <g transform="translate(34, 94)">
+    <rect width="656" height="106" rx="20" class="card" stroke-width="1.2" />
+    <rect width="656" height="106" rx="20" fill="url(#eGlow)" />
+    <text x="24" y="38" class="t ink">B.E. Electronics and Communication</text>
+    <text x="24" y="66" class="p ink">V.S.B. Engineering College (Autonomous), Karur. 2024–2028 · Third year.</text>
+    <text x="24" y="88" class="p ink">CGPA: 8.11/10 · Smart India Hackathon 2026 internal round selected.</text>
+  </g>
+  <g transform="translate(710, 94)">
+    <rect width="656" height="106" rx="20" class="card" stroke-width="1.2" />
+    <rect width="656" height="106" rx="20" fill="url(#eGlow)" />
+    <text x="24" y="38" class="t ink">NPTEL &amp; Certifications</text>
+    <text x="24" y="66" class="p ink">Analog Circuits · Semiconductor Devices (IIT Hyderabad)</text>
+    <text x="24" y="88" class="p ink">Microsoft AI Skills Fest 2026 · FutureSkills Prime IoT (Silver)</text>
+  </g>
+
+  <!-- Beyond code (slightly tilted rose heading matching website) -->
+  <text x="34" y="252" transform="rotate(-2 34 252)" class="h rose">Beyond code</text>
+
+  <g transform="translate(34, 272)">
+    <rect width="428" height="114" rx="20" class="card" stroke-width="1.2" />
+    <rect width="428" height="114" rx="20" fill="url(#eGlow)" />
+    <text x="24" y="38" class="t ink">UI/UX design</text>
+    <text x="24" y="66" class="p ink">Self-studying, and I enjoy making things</text>
+    <text x="24" y="88" class="p ink">look distinctive.</text>
+  </g>
+  <g transform="translate(486, 272)">
+    <rect width="428" height="114" rx="20" class="card" stroke-width="1.2" />
+    <rect width="428" height="114" rx="20" fill="url(#eGlow)" />
+    <text x="24" y="38" class="t ink">Communication</text>
+    <text x="24" y="66" class="p ink">Comfortable presenting, including</text>
+    <text x="24" y="88" class="p ink">paper presentations.</text>
+  </g>
+  <g transform="translate(938, 272)">
+    <rect width="428" height="114" rx="20" class="card" stroke-width="1.2" />
+    <rect width="428" height="114" rx="20" fill="url(#eGlow)" />
+    <text x="24" y="38" class="t ink">Research</text>
+    <text x="24" y="66" class="p ink">Working towards an IEEE publication.</text>
+  </g>
+</svg>

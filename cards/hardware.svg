@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 225" width="1400" height="225" role="img" aria-label="Hardware">
+  <defs>
+    <style>
+      .wrap { fill: #fdf8fa; stroke: #efd3e2; }
+      .card { fill: #ffffff; stroke: #b79ae0; }
+      .ink { fill: #4a1d45; }
+      .roseLine { stroke: #c0396b; }
+      .h { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 30px; font-weight: 700; letter-spacing: 6px; }
+      .t { font-family: Georgia, "Times New Roman", serif; font-size: 19px; font-weight: 700; }
+      .p { font-family: system-ui, -apple-system, sans-serif; font-size: 14.5px; opacity: 0.92; }
+      @media (prefers-color-scheme: dark) {
+        .wrap { fill: #1c0f1d; stroke: #553254; }
+        .card { fill: #2c1830; stroke: #b79ae0; }
+        .ink { fill: #fbe9f2; }
+        .roseLine { stroke: #ff7fae; }
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1398" height="223" rx="24" class="wrap" stroke-width="1.5" />
+  <text x="34" y="48" class="h ink">HARDWARE</text>
+  <line x1="34" y1="62" x2="1366" y2="62" class="roseLine" stroke-width="3.5" stroke-dasharray="10 8" />
+
+  <g transform="translate(34, 82)">
+    <rect width="656" height="114" rx="8" class="card" stroke-width="2" stroke-dasharray="8 6" />
+    <text x="24" y="40" class="t ink">SonicVane</text>
+    <text x="24" y="70" class="p ink">Finds the direction of a sound with two INMP441 microphones</text>
+    <text x="24" y="92" class="p ink">on an ESP32. Team of three.</text>
+  </g>
+  <g transform="translate(710, 82)">
+    <rect width="656" height="114" rx="8" class="card" stroke-width="2" stroke-dasharray="8 6" />
+    <text x="24" y="40" class="t ink">Fire and Smoke Detection</text>
+    <text x="24" y="70" class="p ink">Arduino with MQ-2 and flame sensors, a buzzer and SMS alerts</text>
+    <text x="24" y="92" class="p ink">through a SIM800L module.</text>
+  </g>
+</svg>
