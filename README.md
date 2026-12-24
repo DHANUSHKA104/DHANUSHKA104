@@ -1,11 +1,10 @@
 <p align="center">
-  <img src="./hero.svg" width="100%" alt="Dhanushka K S — ECE undergraduate • AI, web and embedded" />
+  <a href="https://dhanushka104.github.io/DHANUSHKA104/"><img src="./hero.svg" width="100%" alt="Dhanushka K S — ECE undergraduate • AI, web and embedded (Click for interactive portfolio)" /></a>
 </p>
 
 <p align="center">
-  <a href="https://dhanushka104.github.io/DHANUSHKA104/"><img src="https://img.shields.io/badge/Interactive%20Portfolio-Light%20%2F%20Dark%20%2B%20Live%20Bot-c0396b?style=for-the-badge&labelColor=4a1d45" alt="Interactive Portfolio" /></a>
-  <img src="https://img.shields.io/badge/B.E.%20ECE-2024--2028-c0396b?style=for-the-badge&labelColor=4a1d45" alt="B.E. ECE 2024-2028" />
-  <img src="https://img.shields.io/badge/V.S.B.%20Engineering%20College-Karur-8c6bc4?style=for-the-badge&labelColor=4a1d45" alt="V.S.B. Engineering College, Karur" />
+  <a href="https://dhanushka104.github.io/DHANUSHKA104/"><img src="https://img.shields.io/badge/Interactive%20Portfolio-Open%20Live%20Site%20%E2%86%97-c0396b?style=for-the-badge&labelColor=4a1d45" alt="Interactive Portfolio — Open Live Site" /></a>
+  <img src="https://img.shields.io/badge/B.E.%20ECE-V.S.B.%20Karur%20('28)-8c6bc4?style=for-the-badge&labelColor=4a1d45" alt="B.E. ECE — V.S.B. Karur" />
   <img src="https://img.shields.io/badge/Infosys%20Springboard-7.0%20(Java)-d96b43?style=for-the-badge&labelColor=4a1d45" alt="Infosys Springboard Virtual Internship 7.0 (Java)" />
 </p>
 
