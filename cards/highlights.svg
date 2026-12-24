@@ -19,7 +19,7 @@
     </style>
   </defs>
   <rect x="1" y="1" width="1398" height="208" rx="24" class="wrap" stroke-width="1.5" />
-  <text x="700" y="48" text-anchor="middle" class="h ink"><tspan fill="#f59e7b">✦ </tspan>Achievements<tspan fill="#f59e7b"> ✦</tspan></text>
+  <text x="700" y="48" text-anchor="middle" class="h ink"><tspan fill="#f59e7b"><animate attributeName="opacity" values="1;0.45;1" dur="2.6s" repeatCount="indefinite" />✦ </tspan>Achievements<tspan fill="#f59e7b"><animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite" /> ✦</tspan></text>
 
   <g transform="translate(34, 72)">
     <rect width="428" height="112" rx="20" class="card" stroke-width="1.2" />

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 452 175" width="452" height="175" role="img" aria-label="PowerCut">
+  <defs>
+    <radialGradient id="rg" cx="50%" cy="-25%" r="85%">
+      <stop offset="0%" stop-color="#e58fb4" stop-opacity="0.30" />
+      <stop offset="68%" stop-color="#ffffff" stop-opacity="0" />
+      <animate attributeName="cx" values="25%;75%;25%" begin="1.2s" dur="7s" repeatCount="indefinite" />
+    </radialGradient>
+    <style>
+      .card { fill: #ffffff; stroke: #efd3e2; }
+      .ink { fill: #4a1d45; }
+      .rose { fill: #c0396b; }
+      .t { font-family: Georgia, "Times New Roman", serif; font-size: 20px; font-weight: 700; }
+      .p { font-family: system-ui, -apple-system, sans-serif; font-size: 14.5px; opacity: 0.92; }
+      .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 700; }
+      
+      @media (prefers-color-scheme: dark) {
+        .card { fill: #2c1830; stroke: #553254; }
+        .wrap { fill: #1c0f1d; stroke: #553254; }
+        .ink { fill: #fbe9f2; }
+        .rose { fill: #ff7fae; }
+        .roseStroke { stroke: #ff7fae; }
+        .chip { fill: #2c1830; stroke: #553254; }
+        .chipPop { fill: #ff7fae; stroke: #ff7fae; }
+        .chipPopText { fill: #1c0f1d; }
+      }
+
+    </style>
+  </defs>
+  <rect x="1" y="1" width="450" height="173" rx="24" class="card" stroke-width="1.5" />
+  <rect x="1" y="1" width="450" height="173" rx="24" fill="url(#rg)" />
+  <text x="26" y="42" class="t ink">PowerCut</text>
+  <text x="26" y="74" class="p ink">Tests and repairs crash consistency when</text>
+  <text x="26" y="97" class="p ink">a transaction is cut off midway</text>
+  <text x="426" y="152" text-anchor="end" class="tag rose">GitHub ↗</text>
+</svg>

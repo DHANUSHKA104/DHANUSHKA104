@@ -49,6 +49,14 @@
       .blink { animation: bl 0.9s steps(2, start) infinite; }
       .netLine { stroke-dasharray: 220; animation: lineCycle 3.8s ease-in-out both infinite; }
       .netLineB { stroke-dasharray: 220; animation: lineCycle 4.6s ease-in-out 1.4s both infinite; }
+      .burstA { transform-box: fill-box; transform-origin: center; animation: burstPop 4.8s ease-out infinite; }
+      .burstB { transform-box: fill-box; transform-origin: center; animation: burstPop 5.6s ease-out 2.3s infinite; }
+
+      @keyframes burstPop {
+        0%, 10% { transform: scale(0.15); opacity: 0; }
+        25% { opacity: 0.9; }
+        70%, 100% { transform: scale(1.85); opacity: 0; }
+      }
 
       @keyframes dropIn {
         0% { opacity: 0; transform: translateY(-95px) rotate(28deg) scale(1.65); }
@@ -141,6 +149,24 @@
     <circle cx="1295" cy="395" r="3.5" fill="#b79ae0" />
     <circle cx="810" cy="435" r="3.5" fill="#c0396b" />
     <circle cx="605" cy="405" r="3" fill="#f59e7b" />
+  </g>
+
+  <!-- Sparkle Particle Bursts (echoing click bursts) -->
+  <g class="burstA" transform="translate(275, 225)">
+    <circle cx="0" cy="-24" r="3.5" fill="#c0396b" />
+    <circle cx="21" cy="-12" r="3" fill="#b79ae0" />
+    <circle cx="21" cy="12" r="3.5" fill="#f59e7b" />
+    <circle cx="0" cy="24" r="3" fill="#c0396b" />
+    <circle cx="-21" cy="12" r="3.5" fill="#b79ae0" />
+    <circle cx="-21" cy="-12" r="3" fill="#f59e7b" />
+  </g>
+  <g class="burstB" transform="translate(1085, 295)">
+    <circle cx="0" cy="-22" r="3" fill="#f59e7b" />
+    <circle cx="19" cy="-11" r="3.5" fill="#c0396b" />
+    <circle cx="19" cy="11" r="3" fill="#b79ae0" />
+    <circle cx="0" cy="22" r="3.5" fill="#f59e7b" />
+    <circle cx="-19" cy="11" r="3" fill="#c0396b" />
+    <circle cx="-19" cy="-11" r="3.5" fill="#b79ae0" />
   </g>
 
   <!-- Hanging Robot -->

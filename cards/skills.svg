@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 278" width="1400" height="278" role="img" aria-label="Skills">
+  <defs><style>
+    .wrap { fill: #fdf8fa; stroke: #efd3e2; }
+    .chip { fill: #ffffff; stroke: #efd3e2; }
+    .chipPop { fill: #c0396b; stroke: #c0396b; }
+    .ink { fill: #4a1d45; }
+    .chipPopText { fill: #fdf8fa; }
+    .roseStroke { stroke: #c0396b; }
+    .h { font-family: Georgia, "Times New Roman", serif; font-size: 34px; font-weight: 700; }
+    .ct { font-family: system-ui, -apple-system, sans-serif; font-size: 14.5px; font-weight: 500; }
+    .popAnim {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: chipWave 5.5s ease-in-out infinite;
+    }
+    @keyframes chipWave {
+      0%, 70%, 100% { transform: scale(1) rotate(0deg); }
+      82% { transform: scale(1.10) rotate(-3.5deg); }
+      92% { transform: scale(0.98) rotate(1deg); }
+    }
+    
+      @media (prefers-color-scheme: dark) {
+        .card { fill: #2c1830; stroke: #553254; }
+        .wrap { fill: #1c0f1d; stroke: #553254; }
+        .ink { fill: #fbe9f2; }
+        .rose { fill: #ff7fae; }
+        .roseStroke { stroke: #ff7fae; }
+        .chip { fill: #2c1830; stroke: #553254; }
+        .chipPop { fill: #ff7fae; stroke: #ff7fae; }
+        .chipPopText { fill: #1c0f1d; }
+      }
+
+  </style></defs>
+  <rect x="1" y="1" width="1398" height="276" rx="24" class="wrap" stroke-width="1.5" />
+  <text x="1364" y="50" text-anchor="end" class="h ink">Skills</text>
+  <path d="M 1268 62 q 6 -5 12 0 t 12 0 t 12 0 t 12 0 t 12 0 t 12 0 t 12 0 t 12 0" fill="none" class="roseStroke" stroke-width="2.5" stroke-linecap="round" />
+  <g class="popAnim" style="animation-delay:0.0s">
+    <rect x="204.0" y="108" width="76.0" height="38" rx="19" class="chipPop" stroke-width="1.3" />
+    <text x="242.0" y="132" text-anchor="middle" class="ct chipPopText">Java</text>
+  </g>
+  <g>
+    <rect x="292.0" y="108" width="142.5" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="363.2" y="132" text-anchor="middle" class="ct ink">Spring Boot</text>
+  </g>
+  <g>
+    <rect x="446.5" y="108" width="123.5" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="508.2" y="132" text-anchor="middle" class="ct ink">REST APIs</text>
+  </g>
+  <g>
+    <rect x="582.0" y="108" width="76.0" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="620.0" y="132" text-anchor="middle" class="ct ink">HTML</text>
+  </g>
+  <g>
+    <rect x="670.0" y="108" width="72.0" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="706.0" y="132" text-anchor="middle" class="ct ink">CSS</text>
+  </g>
+  <g>
+    <rect x="754.0" y="108" width="85.5" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="796.8" y="132" text-anchor="middle" class="ct ink">MySQL</text>
+  </g>
+  <g>
+    <rect x="851.5" y="108" width="152.0" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="927.5" y="132" text-anchor="middle" class="ct ink">scikit-learn</text>
+  </g>
+  <g>
+    <rect x="1015.5" y="108" width="180.5" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="1105.8" y="132" text-anchor="middle" class="ct ink">Sensors and IoT</text>
+  </g>
+  <g class="popAnim" style="animation-delay:3.3000000000000003s">
+    <rect x="274.5" y="160" width="95.0" height="38" rx="19" class="chipPop" stroke-width="1.3" />
+    <text x="322.0" y="184" text-anchor="middle" class="ct chipPopText">Python</text>
+  </g>
+  <g>
+    <rect x="381.5" y="160" width="104.5" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="433.8" y="184" text-anchor="middle" class="ct ink">FastAPI</text>
+  </g>
+  <g class="popAnim" style="animation-delay:0.0s">
+    <rect x="498.0" y="160" width="85.5" height="38" rx="19" class="chipPop" stroke-width="1.3" />
+    <text x="540.8" y="184" text-anchor="middle" class="ct chipPopText">React</text>
+  </g>
+  <g>
+    <rect x="595.5" y="160" width="133.0" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="662.0" y="184" text-anchor="middle" class="ct ink">JavaScript</text>
+  </g>
+  <g>
+    <rect x="740.5" y="160" width="152.0" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="816.5" y="184" text-anchor="middle" class="ct ink">Tailwind CSS</text>
+  </g>
+  <g>
+    <rect x="904.5" y="160" width="95.0" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="952.0" y="184" text-anchor="middle" class="ct ink">SQLite</text>
+  </g>
+  <g>
+    <rect x="1011.5" y="160" width="114.0" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="1068.5" y="184" text-anchor="middle" class="ct ink">ChromaDB</text>
+  </g>
+  <g class="popAnim" style="animation-delay:0.0s">
+    <rect x="374.8" y="212" width="133.0" height="38" rx="19" class="chipPop" stroke-width="1.3" />
+    <text x="441.2" y="236" text-anchor="middle" class="ct chipPopText">Gemini API</text>
+  </g>
+  <g>
+    <rect x="519.8" y="212" width="72.0" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="555.8" y="236" text-anchor="middle" class="ct ink">C</text>
+  </g>
+  <g>
+    <rect x="603.8" y="212" width="104.5" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="656.0" y="236" text-anchor="middle" class="ct ink">Arduino</text>
+  </g>
+  <g class="popAnim" style="animation-delay:3.3000000000000003s">
+    <rect x="720.2" y="212" width="85.5" height="38" rx="19" class="chipPop" stroke-width="1.3" />
+    <text x="763.0" y="236" text-anchor="middle" class="ct chipPopText">ESP32</text>
+  </g>
+  <g>
+    <rect x="817.8" y="212" width="72.0" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="853.8" y="236" text-anchor="middle" class="ct ink">Git</text>
+  </g>
+  <g>
+    <rect x="901.8" y="212" width="123.5" height="38" rx="19" class="chip" stroke-width="1.3" />
+    <text x="963.5" y="236" text-anchor="middle" class="ct ink">Streamlit</text>
+  </g>
+</svg>

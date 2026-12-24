@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 62" width="1400" height="62" role="img" aria-label="Recent builds NEW">
+  <defs><style>
+    .ink { fill: #4a1d45; }
+    .h { font-family: Georgia, "Times New Roman", serif; font-size: 36px; font-weight: 700; }
+    .badge { fill: #f59e7b; }
+    .bt { font-family: system-ui, sans-serif; font-size: 13px; font-weight: 800; fill: #4a1d45; letter-spacing: 0.6px; }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: bp 2.6s ease-in-out infinite; }
+    @keyframes bp { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+    
+      @media (prefers-color-scheme: dark) {
+        .card { fill: #2c1830; stroke: #553254; }
+        .wrap { fill: #1c0f1d; stroke: #553254; }
+        .ink { fill: #fbe9f2; }
+        .rose { fill: #ff7fae; }
+        .roseStroke { stroke: #ff7fae; }
+        .chip { fill: #2c1830; stroke: #553254; }
+        .chipPop { fill: #ff7fae; stroke: #ff7fae; }
+        .chipPopText { fill: #1c0f1d; }
+      }
+
+  </style></defs>
+  <text x="8" y="44" class="h ink">Recent builds</text>
+  <g class="pulse">
+    <rect x="262" y="18" width="54" height="24" rx="9" class="badge" />
+    <text x="289" y="35" text-anchor="middle" class="bt">NEW</text>
+  </g>
+</svg>
