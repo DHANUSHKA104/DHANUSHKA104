@@ -9,26 +9,68 @@
       <stop offset="50%" stop-color="#c0396b" />
       <stop offset="100%" stop-color="#f59e7b" />
     </linearGradient>
+
+    <clipPath id="clipLine1">
+      <rect x="590" y="330" width="0" height="48">
+        <animate attributeName="width" values="0;182;182;0;0" keyTimes="0;0.18;0.34;0.41;1" dur="9s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="clipLine2">
+      <rect x="451" y="330" width="0" height="48">
+        <animate attributeName="width" values="0;0;460;460;0" keyTimes="0;0.42;0.68;0.91;1" dur="9s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+
     <style>
       .bg { fill: #fdf8fa; stroke: #efd3e2; }
       .ink { fill: #4a1d45; }
       .rose { fill: #c0396b; }
       .cord { stroke: #c0396b; }
       .botStroke { stroke: #4a1d45; }
-      .title { font-family: Georgia, "Times New Roman", serif; font-size: 92px; font-weight: 700; letter-spacing: -0.5px; }
+      .title { font-family: Georgia, "Times New Roman", serif; font-size: 92px; font-weight: 700; }
       .sub { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 21px; font-weight: 400; opacity: 0.92; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 23px; font-weight: 700; }
       .say { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 600; }
+
+      .ch {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: dropIn 0.85s cubic-bezier(0.2, 1.55, 0.4, 1) both;
+      }
+      .hop {
+        transform-box: fill-box;
+        transform-origin: center bottom;
+        animation: hopWave 6.4s ease-in-out infinite;
+      }
       .swing { transform-origin: 1255px 0px; animation: sw 3s ease-in-out infinite alternate; }
       .float1 { animation: fl1 6s ease-in-out infinite alternate; }
       .float2 { animation: fl2 7.5s ease-in-out infinite alternate; }
-      .blink { animation: bl 1s steps(2, start) infinite; }
-      .eyeLook { animation: look 5s ease-in-out infinite alternate; }
-      @keyframes sw { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+      .eyeLook { animation: look 4.5s ease-in-out infinite alternate; }
+      .blink { animation: bl 0.9s steps(2, start) infinite; }
+      .netLine { stroke-dasharray: 220; animation: lineCycle 3.8s ease-in-out both infinite; }
+      .netLineB { stroke-dasharray: 220; animation: lineCycle 4.6s ease-in-out 1.4s both infinite; }
+
+      @keyframes dropIn {
+        0% { opacity: 0; transform: translateY(-95px) rotate(28deg) scale(1.65); }
+        70% { opacity: 1; transform: translateY(7px) rotate(-3deg) scale(0.97); }
+        100% { opacity: 1; transform: translateY(0) rotate(0deg) scale(1); }
+      }
+      @keyframes hopWave {
+        0%, 68%, 100% { transform: translateY(0) scale(1); }
+        76% { transform: translateY(-14px) scale(1.05); }
+        84% { transform: translateY(2px) scale(0.98); }
+        90% { transform: translateY(-5px) scale(1.02); }
+      }
+      @keyframes sw { from { transform: rotate(-7.5deg); } to { transform: rotate(7.5deg); } }
       @keyframes fl1 { from { transform: translate(0px, 0px); } to { transform: translate(12px, -10px); } }
       @keyframes fl2 { from { transform: translate(0px, 0px); } to { transform: translate(-10px, 12px); } }
+      @keyframes look { 0% { transform: translate(-3.5px, 1px); } 50% { transform: translate(3.5px, -1px); } 100% { transform: translate(0px, 2px); } }
       @keyframes bl { to { opacity: 0; } }
-      @keyframes look { 0% { transform: translate(-3px, 1px); } 50% { transform: translate(3px, -1px); } 100% { transform: translate(0px, 2px); } }
+      @keyframes lineCycle {
+        0%, 100% { stroke-dashoffset: 220; opacity: 0.15; }
+        35%, 65% { stroke-dashoffset: 0; opacity: 0.72; }
+      }
+
       @media (prefers-color-scheme: dark) {
         .bg { fill: #1c0f1d; stroke: #553254; }
         .ink { fill: #fbe9f2; }
@@ -40,50 +82,68 @@
 
   <rect x="1" y="1" width="1398" height="518" rx="26" class="bg" stroke-width="2" />
   <rect x="1" y="1" width="1398" height="518" rx="26" fill="url(#topGlow)" opacity="0.7" />
-  <rect x="30" y="1" width="1340" height="4" rx="2" fill="url(#accentBar)" />
 
-  <!-- Constellation cluster bottom-left matching interactive portfolio -->
-  <g opacity="0.55" stroke-width="1.3">
-    <line x1="175" y1="395" x2="120" y2="338" stroke="#c0396b" />
-    <line x1="175" y1="395" x2="195" y2="335" stroke="#c0396b" />
-    <line x1="175" y1="395" x2="210" y2="328" stroke="#c0396b" />
-    <line x1="175" y1="395" x2="315" y2="395" stroke="#f59e7b" />
-    <line x1="175" y1="395" x2="155" y2="475" stroke="#b79ae0" />
-    <line x1="175" y1="395" x2="65" y2="455" stroke="#c0396b" />
-    <circle cx="120" cy="338" r="3.5" fill="#c0396b" />
-    <circle cx="195" cy="335" r="3" fill="#c0396b" />
-    <circle cx="210" cy="328" r="4" fill="#c0396b" />
-    <circle cx="315" cy="395" r="4" fill="#f59e7b" />
-    <circle cx="155" cy="475" r="3.5" fill="#b79ae0" />
-    <circle cx="65" cy="455" r="3.5" fill="#c0396b" />
+  <!-- Top animated progress line -->
+  <rect x="30" y="1" width="0" height="4" rx="2" fill="url(#accentBar)">
+    <animate attributeName="width" from="0" to="1340" dur="1.4s" fill="freeze" />
+  </rect>
+
+  <!-- Dynamic Constellation Cluster 1 (bottom-left) -->
+  <g stroke-width="1.4">
+    <line x1="175" y1="395" x2="120" y2="338" stroke="#c0396b" class="netLine" />
+    <line x1="175" y1="395" x2="195" y2="335" stroke="#c0396b" class="netLine" />
+    <line x1="175" y1="395" x2="210" y2="328" stroke="#b79ae0" class="netLine" />
+    <line x1="175" y1="395" x2="315" y2="395" stroke="#f59e7b" class="netLine" />
+    <line x1="175" y1="395" x2="155" y2="475" stroke="#b79ae0" class="netLine" />
+    <line x1="175" y1="395" x2="65" y2="455" stroke="#c0396b" class="netLine" />
+    <circle cx="175" cy="395" r="4" fill="#c0396b" opacity="0.7" />
+    <circle cx="120" cy="338" r="3.5" fill="#c0396b" opacity="0.7" />
+    <circle cx="195" cy="335" r="3" fill="#c0396b" opacity="0.7" />
+    <circle cx="210" cy="328" r="4" fill="#b79ae0" opacity="0.75" />
+    <circle cx="315" cy="395" r="4" fill="#f59e7b" opacity="0.75" />
+    <circle cx="155" cy="475" r="3.5" fill="#b79ae0" opacity="0.75" />
+    <circle cx="65" cy="455" r="3.5" fill="#c0396b" opacity="0.75" />
   </g>
 
-  <!-- Floating blush/lilac/peach particles -->
-  <g class="float1" opacity="0.65">
-    <circle cx="110" cy="115" r="3.5" fill="#b79ae0" />
+  <!-- Dynamic Constellation Cluster 2 (top-left & bottom-right) -->
+  <g stroke-width="1.3">
+    <line x1="150" y1="125" x2="88" y2="85" stroke="#b79ae0" class="netLineB" />
+    <line x1="150" y1="125" x2="235" y2="95" stroke="#c0396b" class="netLineB" />
+    <line x1="150" y1="125" x2="190" y2="192" stroke="#f59e7b" class="netLineB" />
+    <line x1="1150" y1="420" x2="1055" y2="390" stroke="#c0396b" class="netLineB" />
+    <line x1="1150" y1="420" x2="1245" y2="375" stroke="#b79ae0" class="netLineB" />
+    <line x1="1150" y1="420" x2="1210" y2="480" stroke="#f59e7b" class="netLineB" />
+    <circle cx="150" cy="125" r="3.5" fill="#c0396b" opacity="0.65" />
+    <circle cx="88" cy="85" r="3" fill="#b79ae0" opacity="0.65" />
+    <circle cx="235" cy="95" r="3.5" fill="#c0396b" opacity="0.65" />
+    <circle cx="190" cy="192" r="3" fill="#f59e7b" opacity="0.65" />
+    <circle cx="1150" cy="420" r="4" fill="#c0396b" opacity="0.65" />
+    <circle cx="1055" cy="390" r="3" fill="#c0396b" opacity="0.65" />
+    <circle cx="1245" cy="375" r="3.5" fill="#b79ae0" opacity="0.65" />
+    <circle cx="1210" cy="480" r="3" fill="#f59e7b" opacity="0.65" />
+  </g>
+
+  <!-- Floating Particles -->
+  <g class="float1" opacity="0.68">
     <circle cx="285" cy="70" r="3" fill="#b79ae0" />
-    <circle cx="225" cy="165" r="3.5" fill="#f59e7b" />
     <circle cx="505" cy="95" r="3" fill="#f59e7b" />
     <circle cx="645" cy="80" r="3.5" fill="#c0396b" />
     <circle cx="885" cy="110" r="3" fill="#b79ae0" />
     <circle cx="1015" cy="135" r="3.5" fill="#c0396b" />
-    <circle cx="1070" cy="415" r="3.5" fill="#c0396b" />
     <circle cx="940" cy="455" r="3" fill="#f59e7b" />
     <circle cx="485" cy="445" r="3.5" fill="#b79ae0" />
   </g>
-  <g class="float2" opacity="0.6">
+  <g class="float2" opacity="0.62">
     <circle cx="68" cy="215" r="3.5" fill="#c0396b" />
-    <circle cx="180" cy="255" r="3" fill="#b79ae0" />
-    <circle cx="395" cy="150" r="3.5" fill="#c0396b" />
-    <circle cx="765" cy="175" r="3" fill="#f59e7b" />
+    <circle cx="395" cy="145" r="3.5" fill="#c0396b" />
+    <circle cx="765" cy="160" r="3" fill="#f59e7b" />
     <circle cx="1145" cy="245" r="3.5" fill="#f59e7b" />
     <circle cx="1295" cy="395" r="3.5" fill="#b79ae0" />
-    <circle cx="810" cy="425" r="3.5" fill="#c0396b" />
-    <circle cx="345" cy="470" r="3" fill="#c0396b" />
-    <circle cx="605" cy="380" r="3" fill="#f59e7b" />
+    <circle cx="810" cy="435" r="3.5" fill="#c0396b" />
+    <circle cx="605" cy="405" r="3" fill="#f59e7b" />
   </g>
 
-  <!-- Hanging Robot (exact mascot from interactive portfolio) -->
+  <!-- Hanging Robot -->
   <g class="swing">
     <g transform="translate(1195, 0) scale(1.18)">
       <path d="M50 0q18 8 0 16t0 16t0 16t0 16" fill="none" class="cord" stroke-width="4" />
@@ -101,13 +161,41 @@
         <ellipse cx="61" cy="163" rx="6" ry="8" />
       </g>
       <path d="M50 194v10" stroke="#888888" stroke-width="3" />
-      <circle cx="50" cy="204" r="6" fill="#f43f5e" />
+      <circle cx="50" cy="204" r="6" fill="#f43f5e">
+        <animate attributeName="opacity" values="1;0.4;1" dur="1.8s" repeatCount="indefinite" />
+      </circle>
     </g>
-    <text x="1254" y="274" text-anchor="middle" class="say rose">hi there!</text>
+    <text x="1254" y="274" text-anchor="middle" class="say rose">
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="6s" repeatCount="indefinite" />
+      hi there!
+    </text>
+    <text x="1254" y="274" text-anchor="middle" class="say rose">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.45;0.5;0.95;1" dur="6s" repeatCount="indefinite" />
+      poke me
+    </text>
   </g>
 
-  <!-- Hero Typography -->
-  <text x="680" y="255" text-anchor="middle" class="title ink">Dhanushka K S</text>
+  <!-- Staggered Jumping Name ("Dhanushka K S") — always visible after entrance + wave jump -->
+  <g>
+    <g class="hop" style="animation-delay:1.80s"><text x="321.2" y="255" class="title ink ch" style="animation-delay:0.00s">D</text></g>
+    <g class="hop" style="animation-delay:1.87s"><text x="397.5" y="255" class="title ink ch" style="animation-delay:0.07s">h</text></g>
+    <g class="hop" style="animation-delay:1.94s"><text x="459.5" y="255" class="title ink ch" style="animation-delay:0.14s">a</text></g>
+    <g class="hop" style="animation-delay:2.01s"><text x="513.8" y="255" class="title ink ch" style="animation-delay:0.21s">n</text></g>
+    <g class="hop" style="animation-delay:2.08s"><text x="576.8" y="255" class="title ink ch" style="animation-delay:0.28s">u</text></g>
+    <g class="hop" style="animation-delay:2.15s"><text x="638.5" y="255" class="title ink ch" style="animation-delay:0.35s">s</text></g>
+    <g class="hop" style="animation-delay:2.22s"><text x="685.2" y="255" class="title ink ch" style="animation-delay:0.42s">h</text></g>
+    <g class="hop" style="animation-delay:2.29s"><text x="747.2" y="255" class="title ink ch" style="animation-delay:0.49s">k</text></g>
+    <g class="hop" style="animation-delay:2.36s"><text x="804.9" y="255" class="title ink ch" style="animation-delay:0.56s">a</text></g>
+    <g class="hop" style="animation-delay:2.50s"><text x="882.0" y="255" class="title ink ch" style="animation-delay:0.70s">K</text></g>
+    <g class="hop" style="animation-delay:2.64s"><text x="979.5" y="255" class="title ink ch" style="animation-delay:0.84s">S</text></g>
+  </g>
+
   <text x="680" y="305" text-anchor="middle" class="sub ink">ECE undergraduate • AI, web and embedded</text>
-  <text x="680" y="362" text-anchor="middle" class="mono rose">I build things that sense and think.<tspan class="blink">▌</tspan></text>
+
+  <!-- Live Typewriter Line ("I’m Dhanushka." <-> "I build things that sense and think.") -->
+  <text x="591.5" y="362" class="mono rose" clip-path="url(#clipLine1)">I&#8217;m Dhanushka.</text>
+  <text x="452.4" y="362" class="mono rose" clip-path="url(#clipLine2)">I build things that sense and think.</text>
+  <rect x="592" y="341" width="12" height="24" class="rose blink">
+    <animate attributeName="x" values="592;773;773;592;452;912;912;452" keyTimes="0;0.18;0.34;0.41;0.42;0.68;0.91;1" dur="9s" repeatCount="indefinite" />
+  </rect>
 </svg>

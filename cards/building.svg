@@ -27,7 +27,10 @@
   <rect x="28" y="24" width="112" height="40" rx="20" class="pill" />
   <text x="84" y="52" text-anchor="middle" class="pillText">Now</text>
 
-  <circle cx="38" cy="96" r="5" class="dot" />
+  <circle cx="38" cy="96" r="5" class="dot">
+    <animate attributeName="r" values="4.5;6.5;4.5" dur="2.2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;0.5;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
   <text x="54" y="101" class="t ink">Building — <tspan font-weight="400" class="s ink">Cloud Security Monitoring at Infosys Springboard 7.0</tspan></text>
 
   <circle cx="38" cy="144" r="5" fill="#b79ae0" />
